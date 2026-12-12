@@ -1,31 +1,31 @@
 #!/usr/bin/env python3
-"""Baccarat Rouge 540 at Home: One DIY Recipe.
+"""Baccarat Rouge 540 at Home: 10.00g, 20% EDP.
 
-Writes a single short DIY perfume recipe (inspired by Baccarat Rouge 540's
-public notes) to /output/entry.txt, UTF-8, 1-1000 characters.
-100-drop concentrate, 4-week maceration, dilution to a ~20% EDP.
-Verified: the recipe is 997 characters / 998 bytes, drops sum to 100.
-Drop total check: 6+18+22+12+12+14+8+6+2 = 100 drops.
+Writes one short DIY perfume recipe to /output/entry.txt, UTF-8,
+1-1000 characters. Rebuilt 2026-12-12 after the Sauvage postmortem:
+every material is weighed in grams to 0.01g (no drops), percentages
+sum to 100%, the concentrate totals 2.00g, and 2.00g + 8.00g alcohol
+makes exactly 10.00g at 20% EDP, stated in the title.
+Checks: 6+18+22+12+12+14+8+6+2 = 100%; grams sum to 2.00g;
+recipe is 999 characters. Lighter cut: 1.50g + 8.50g = 10.00g at 15%.
 """
 
 import os
 
-RECIPE = """Baccarat Rouge 540 at Home - inspired-by EDP, 100-drop concentrate
+RECIPE = """Baccarat Rouge 540 at Home: 10.00g, 20% EDP
 
-TOP: saffron infusion 6 (hay), jasmine 18 (floral)
-HEART: amberwood 22 (mineral wood), ambergris 10% 12 (salty skin)
-BASE: fir balsam 12 (resinous), cedarwood 14 (pencil shavings), sugar cane 8 (caramel), ambroxan 10% 6 (amber lift), oakmoss 2 (fixative, IFRA-limited)
+Weigh at 0.01g (Eden Botanicals/Perfumer's Apprentice), no drops.
+TOP: saffron infusion 0.12g (6%), jasmine absolute 0.36g (18%)
+HEART: amberwood 0.44g (22%), ambergris 10% in DPG 0.24g (12%)
+BASE: fir balsam 0.24g (12%), Atlas cedarwood 0.28g (14%), sugar-cane accord 0.16g (8%), ambroxan 10% in DPG 0.12g (6%), oakmoss absolute 0.04g (2%)
+Concentrate: 2.00g = 100%.
 
-SOURCE: Perfumer's Apprentice, Eden Botanicals - absolutes neat, ambroxan/ambergris 10%.
+1. Dark vial: base, heart, top; swirl 30s each. Right when cedar-resin leads, jasmine glows behind, saffron hay dry on top.
+2. Cap, macerate 4 weeks cool/dark, sniff weekly; ready when saffron softens, amberwood under jasmine, not shouting.
+3. Add 8.00g perfumer's alcohol: 2.00+8.00=10.00g = 20% EDP. Rest 7 days, decant. Skin: salty-sweet in 10 min, woody-amber trail 6-8h.
+4. Lighter: 1.50g concentrate + 8.50g alcohol = 10.00g at 15%.
 
-METHOD
-1. Blend top to base, swirling after each: saffron-gold, woody-amber, sweet-resinous.
-2. Cap, macerate 4 weeks cool and dark; sniff weekly - done when saffron softens, amberwood under jasmine.
-3. Add 40 ml perfumer's alcohol (190°) for ~20% EDP; rest 7 days, decant to sprayer.
-4. Summer: 30 ml alcohol + 10 ml distilled water, oakmoss 1 drop.
-
-WEAR
-Spray once per wrist and at the neck; wait 10 min for the amber to bloom. Store dark glass, cool and dark, away from kids and pets. Patch-test, wait 24 h; never wear neat. Alcohol flammable: no flame, ventilate.
+Original public-notes blend. Patch-test 24h, never neat (oakmoss IFRA-limited); flammable: ventilate, no flame. Store cool/dark, from kids/pets.
 """
 
 
